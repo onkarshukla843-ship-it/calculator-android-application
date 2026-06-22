@@ -1,0 +1,43 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Calculator" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+    </style>
+
+    <style name="Theme.Calculator" parent="Base.Theme.Calculator" />
+
+    <style name="rowStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:orientation">horizontal</item>
+    </style>
+
+    <style name="btnBase" parent="Widget.Material3.Button">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:padding">0dp</item>
+        <!-- Material Design recommends buttons to be no wider than 320dp -->
+        <item name="android:maxWidth">320dp</item>
+    </style>
+
+    <style name="btnGray" parent="btnBase">
+        <item name="backgroundTint">@color/gray_button</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <style name="btnDark" parent="btnBase">
+        <item name="backgroundTint">@color/dark_button</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="btnOrange" parent="btnBase">
+        <item name="backgroundTint">@color/orange_button</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+</resources>
